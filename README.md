@@ -49,10 +49,10 @@ javac *.java
 java Main
 ````
 ## D) Screenshots
-![Output](docs/screenshots/output.docs\screenshots\D-class.png)
+
+![Output](C:\Users\Kausar\IdeaProjects\Assignment1 M.Kaussar\docs\screenshots\D-class.png)
 
 ## E) Reflection Section
 ``````
-I learned how to built a program using classes and objects. Also, i learned how to use one class into
-another class. The most challenge part for me was working with arrays(null, must to check...) and some
--times syntax ERROR.
+In this assignment, i learned how to build a program using classes and objects. I learned how to use private and public fields with setter and getter. Also, i learned how to use one class inside another class, this is called composition.
+The most challenge part for me was working with arrays, because some objects can be null so it had to check. Sometimes i did syntax errors.
