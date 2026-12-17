@@ -50,7 +50,8 @@ java Main
 ````
 ## D) Screenshots
 
-![Output](C:\Users\Kausar\IdeaProjects\Assignment1 M.Kaussar\docs\screenshots\D-class.png)
+![Output](docs/screenshots/D-class.png)
+
 
 ## E) Reflection Section
 ``````
